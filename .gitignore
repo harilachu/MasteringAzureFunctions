@@ -1,0 +1,6 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/hellow-world-functions/.vs
+/hellow-world-functions/hellow-world-functions/Properties/PublishProfiles/hello-world-portal-function - One Deploy.pubxml

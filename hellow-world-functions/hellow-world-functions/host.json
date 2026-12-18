@@ -1,0 +1,50 @@
+{
+  "version": "2.0",
+  "telemetryMode": "OpenTelemetry",
+  "concurrency": {
+    "dynamicConcurrencyEnabled": true,
+    "snapshotPersistenceEnabled": true
+  },
+  "functionTimeout": "00:05:00",
+  "healthMonitor": {
+    "enabled": true,
+    "healthCheckInterval": "00:00:10",
+    "healthCheckWindow": "00:02:00",
+    "healthCheckThreshold": 6,
+    "counterThreshold": 0.80
+  },
+
+  "logging": {
+    "logLevel": {
+      "Function.httpget": "Information",
+      "Function.httppost": "Warning",
+      "default": "None"
+    }
+  },
+  "extensions": {
+    "blobs": {},
+    "cosmosDb": {},
+    "durableTask": {},
+    "eventHubs": {},
+    "http": {
+      "routePrefix": "api",
+      "maxOutstandingRequests": 200,
+      "maxConcurrentRequests": 100,
+      "dynamicThrottlesEnabled": true,
+      "hsts": {
+        "isEnabled": true,
+        "maxAge": "10"
+      },
+      "customHeaders": {
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    "queues": {},
+    "sendGrid": {},
+    "serviceBus": {}
+  }
+
+
+
+
+}
