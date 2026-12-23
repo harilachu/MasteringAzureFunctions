@@ -7,7 +7,7 @@ using Microsoft.Extensions.Logging;
 using System.Text.Json.Serialization;
 using FromBodyAttribute = Microsoft.Azure.Functions.Worker.Http.FromBodyAttribute;
 
-namespace hellow_world_functions;
+namespace hellow_world_functions.Functions;
 
 public class Function1
 {

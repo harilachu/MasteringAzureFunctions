@@ -18,7 +18,7 @@
     "logLevel": {
       "Function.httpget": "Information",
       "Function.httppost": "Warning",
-      "default": "None"
+      "default": "Information"
     }
   },
   "extensions": {

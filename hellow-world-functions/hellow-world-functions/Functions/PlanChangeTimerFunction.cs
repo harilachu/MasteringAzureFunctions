@@ -4,7 +4,7 @@ using Microsoft.Azure.Functions.Worker;
 using Microsoft.Extensions.Logging;
 using System;
 
-namespace hellow_world_functions;
+namespace hellow_world_functions.Functions;
 
 public class PlanChangeTimerFunction
 {

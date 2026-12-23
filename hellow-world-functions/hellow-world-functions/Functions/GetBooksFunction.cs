@@ -7,7 +7,7 @@ using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using System.Net;
 
-namespace hellow_world_functions;
+namespace hellow_world_functions.Functions;
 
 public class GetBooksFunction
 {

@@ -28,6 +28,8 @@ builder.Configuration
 
 // 2. Register ASP.NET Core integration (replaces .ConfigureFunctionsWebApplication)
 builder.ConfigureFunctionsWebApplication();
+//builder.Services
+//    .AddApplicationInsightsTelemetryWorkerService();
 
 // 3. Register Dependency Injection services & OpenTelemetry (replaces .ConfigureServices)
 string? apiBaseUrl = builder.Configuration["ExternalApi:BaseUrl"];
