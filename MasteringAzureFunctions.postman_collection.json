@@ -1,0 +1,151 @@
+{
+  "info": {
+    "_postman_id": "3c740ccc-d1e6-49f3-85ad-d8b25aa91328",
+    "name": "MasteringAzureFunctions",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "7501529"
+  },
+  "item": [
+    {
+      "name": "GetHttpTrigger",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:7060/api/httpget?name=\"Alex\"",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7060",
+          "path": [
+            "api",
+            "httpget"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": "\"Alex\""
+            },
+            {
+              "key": "code",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PostHttpTrigger",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\":\"Alex\",\r\n    \"age\":30\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:7060/api/httppost",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7060",
+          "path": [
+            "api",
+            "httppost"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": "Alex",
+              "disabled": true
+            },
+            {
+              "key": "age",
+              "value": "30",
+              "disabled": true
+            },
+            {
+              "key": "code",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetBooksFunction",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:7060/api/GetBooksFunction",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7060",
+          "path": [
+            "api",
+            "GetBooksFunction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Trigger EventGrid",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "aeg-event-type",
+            "value": "Notification"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "[\r\n  {\r\n    \"id\": \"demo-event-001\",\r\n    \"eventType\": \"Microsoft.Storage.BlobCreated\",\r\n    \"subject\": \"/blobServices/default/containers/imports/blobs/sales-report-2.csv\",\r\n    \"eventTime\": \"2026-12-22T14:00:00Z\",\r\n    \"data\": {\r\n      \"url\": \"http://127.0.0.1:10000/devstoreaccount1/imports/sales-report-2.csv\"\r\n    },\r\n    \"dataVersion\": \"1.0\"\r\n  }\r\n]",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:7060/runtime/webhooks/EventGrid?functionName=SalesReportIngestionFunction",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7060",
+          "path": [
+            "runtime",
+            "webhooks",
+            "EventGrid"
+          ],
+          "query": [
+            {
+              "key": "functionName",
+              "value": "SalesReportIngestionFunction"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
