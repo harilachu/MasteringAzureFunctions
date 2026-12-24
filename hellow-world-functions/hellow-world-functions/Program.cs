@@ -34,6 +34,31 @@ builder.ConfigureFunctionsWebApplication();
 // 3. Register Dependency Injection services & OpenTelemetry (replaces .ConfigureServices)
 string? apiBaseUrl = builder.Configuration["ExternalApi:BaseUrl"];
 
+// Named HttpClient for calling the internal HTTP Trigger
+builder.Services.AddHttpClient("InternalTranslateApi", client =>
+{
+    var baseUrl = builder.Configuration["TranslateFunctionUrl"]
+        ?? "http://localhost:7060/api/translate";
+    client.BaseAddress = new Uri(baseUrl);
+    client.Timeout = TimeSpan.FromSeconds(30);
+});
+
+// Named HttpClient for calling Azure AI Translator
+builder.Services.AddHttpClient("AzureTranslator", client =>
+{
+    var endpoint = builder.Configuration["TranslatorEndpoint"]
+        ?? "https://api.cognitive.microsofttranslator.com";
+    var key = builder.Configuration["TranslatorKey"] ?? string.Empty;
+    var region = builder.Configuration["TranslatorRegion"] ?? string.Empty;
+
+    client.BaseAddress = new Uri(endpoint);
+    client.DefaultRequestHeaders.Add("Ocp-Apim-Subscription-Key", key);
+    if (!string.IsNullOrWhiteSpace(region))
+    {
+        client.DefaultRequestHeaders.Add("Ocp-Apim-Subscription-Region", region);
+    }
+});
+
 builder.Services.AddOptions<LibraryOptions>()
     .Bind(builder.Configuration.GetSection(LibraryOptions.SectionName))
     .ValidateDataAnnotations()
