@@ -59,6 +59,9 @@ builder.Services.AddHttpClient("AzureTranslator", client =>
     }
 });
 
+// Swap InMemoryLedgerStore for a SQL/Cosmos transactional repository in production
+builder.Services.AddSingleton<ILedgerStore, InMemoryLedgerStore>();
+
 builder.Services.AddOptions<LibraryOptions>()
     .Bind(builder.Configuration.GetSection(LibraryOptions.SectionName))
     .ValidateDataAnnotations()

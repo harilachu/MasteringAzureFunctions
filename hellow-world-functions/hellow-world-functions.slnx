@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="FinTechLedger.Seeder/FinTechLedger.Seeder.csproj" Id="6bd5959e-a608-42b1-a763-3935d2dd4abf" />
   <Project Path="hellow-world-functions/hellow-world-functions.csproj" />
 </Solution>
