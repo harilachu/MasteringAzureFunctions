@@ -1,4 +1,4 @@
-# <img src="assets/icons/function-apps.svg" width="16" height="16" alt="Icon" /> Mastering Azure Functions
+# <img src="assets/icons/function-apps.svg" width="32" height="32" alt="Icon" /> Mastering Azure Functions
 
 Udemy Course solution demonstrating Azure Functions with the **C# isolated worker model**. The solution is under [`hellow-world-functions`](hellow-world-functions/) and contains the Functions app and a Service Bus message seeder.
 
@@ -9,7 +9,7 @@ Udemy Course solution demonstrating Azure Functions with the **C# isolated worke
 🔵 **`hellow-world-functions/FinTechLedger.Seeder`** — Console app that sends sample ledger messages to an Azure Service Bus queue using Microsoft Entra ID credentials.
 
 
-### <img src="assets/icons/function-apps.svg" width="16" height="16" alt="Icon" /> Function examples
+### <img src="assets/icons/function-apps.svg" width="24" height="24" alt="Icon" /> Function examples
 
 | Function name | Trigger type |
 | --- | --- |
@@ -48,7 +48,7 @@ Udemy Course solution demonstrating Azure Functions with the **C# isolated worke
 
 The Functions host uses port `7060` by default in the sample settings. HTTP trigger routes use the `/api` prefix.
 
-### <img src="assets/icons/json-parsing-svgrepo-com.svg" width="16" height="16" alt="Icon" /> Sample `local.settings.json`
+### <img src="assets/icons/json-parsing-svgrepo-com.svg" width="24" height="24" alt="Icon" /> Sample `local.settings.json`
 
 This is a sanitized, valid JSON example. 🔐 Secret values are placeholders; the other setting names and non-secret sample values follow the project settings.
 
@@ -105,7 +105,7 @@ The seeder sends five sample messages to `ledger-entries` by default. Scenarios 
 
 Run the following commands from the solution directory (`hellow-world-functions`):
 
-### <img src="assets/icons/terminal-bash-svgrepo-com.svg" width="16" height="16" alt="Icon" /> Bash
+### <img src="assets/icons/terminal-bash-svgrepo-com.svg" width="24" height="24" alt="Icon" /> Bash
 
 ```bash
 az login
@@ -114,7 +114,7 @@ export SERVICEBUS_QUEUE="ledger-entries"
 dotnet run --project FinTechLedger.Seeder/FinTechLedger.Seeder.csproj
 ```
 
-### <img src="assets/icons/terminal-cmd-svgrepo-com.svg" width="16" height="16" alt="Icon" /> Command Prompt (CMD)
+### <img src="assets/icons/terminal-cmd-svgrepo-com.svg" width="24" height="24" alt="Icon" /> Command Prompt (CMD)
 
 ```cmd
 az login
@@ -123,7 +123,7 @@ set SERVICEBUS_QUEUE=ledger-entries
 dotnet run --project FinTechLedger.Seeder/FinTechLedger.Seeder.csproj
 ```
 
-### <img src="assets/icons/powershell-svgrepo-com.svg" width="16" height="16" alt="Icon" /> PowerShell
+### <img src="assets/icons/powershell-svgrepo-com.svg" width="24" height="24" alt="Icon" /> PowerShell
 
 ```powershell
 az login
