@@ -2,15 +2,7 @@
 
 Udemy Course solution demonstrating Azure Functions with the **C# isolated worker model**. The solution is under [`hellow-world-functions`](hellow-world-functions/) and contains the Functions app and a Service Bus message seeder.
 
- <img src="assets/icons/microsoft-dot-net-icon.svg" width="48" height="48" alt="DotNet" />
- <img src="assets/icons/vs-code-svgrepo-com.svg" width="48" height="48" alt="VsCode" />
- <img src="assets/icons/visual-studio-svgrepo-com.svg" width="48" height="48" alt="VisualStudio" />
- <img src="assets/icons/azure-svgrepo-com.svg" width="48" height="48" alt="Azure" />
- <img src="assets/icons/event-grid-topics.svg" width="48" height="48" alt="EventGrid" />
- <img src="assets/icons/azure-cosmos-db.svg" width="48" height="48" alt="CosmosDB" />
- <img src="assets/icons/azure-service-bus.svg" width="48" height="48" alt="ServiceBus" />
-
-
+ <img src="assets/icons/microsoft-dot-net-icon.svg" width="48" height="48" alt="DotNet" /> <img src="assets/icons/vs-code-svgrepo-com.svg" width="48" height="48" alt="VsCode" /> <img src="assets/icons/visual-studio-svgrepo-com.svg" width="48" height="48" alt="VisualStudio" /> <img src="assets/icons/azure-svgrepo-com.svg" width="48" height="48" alt="Azure" /> <img src="assets/icons/event-grid-topics.svg" width="48" height="48" alt="EventGrid" /> <img src="assets/icons/azure-cosmos-db.svg" width="48" height="48" alt="CosmosDB" /> <img src="assets/icons/azure-service-bus.svg" width="48" height="48" alt="ServiceBus" />
 
 ## 📂 Projects
 
