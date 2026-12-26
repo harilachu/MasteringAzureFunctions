@@ -8,9 +8,8 @@ Udemy Course solution demonstrating Azure Functions with the **C# isolated worke
 
 🔵 **`hellow-world-functions/FinTechLedger.Seeder`** — Console app that sends sample ledger messages to an Azure Service Bus queue using Microsoft Entra ID credentials.
 
----
 
-## <img src="assets/icons/function-apps.svg" width="16" height="16" alt="Icon" /> Function examples
+### <img src="assets/icons/function-apps.svg" width="16" height="16" alt="Icon" /> Function examples
 
 | Function name | Trigger type |
 | --- | --- |
@@ -51,7 +50,7 @@ The Functions host uses port `7060` by default in the sample settings. HTTP trig
 
 ### <img src="assets/icons/json-parsing-svgrepo-com.svg" width="16" height="16" alt="Icon" /> Sample `local.settings.json`
 
-This is a sanitized, valid JSON example. Secret values are placeholders; the other setting names and non-secret sample values follow the project settings.
+This is a sanitized, valid JSON example. 🔐 Secret values are placeholders; the other setting names and non-secret sample values follow the project settings.
 
 ```json
 {
@@ -86,6 +85,13 @@ This is a sanitized, valid JSON example. Secret values are placeholders; the oth
 ```
 
 <img src="assets/icons/terminal-svgrepo-com.svg" width="16" height="16" alt="Icon" /> `ServiceBusConnection__fullyQualifiedNamespace` configures the Service Bus trigger to use namespace-based authentication. Configure the namespace for your own Azure Service Bus resource and authenticate with an identity permitted to receive messages. Other functions may require additional storage, Cosmos DB, Event Grid, or Translator configuration and Azure permissions.
+
+
+### 🔗 Postman HTTP trigger Collection
+
+Postman collection and environment files are included in the `hellow-world-functions/postman` folder. 
+
+Import them into Postman to test the HTTP trigger functions. Update the environment variables with your own values before sending requests.
 
 ---
 
