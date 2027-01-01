@@ -146,6 +146,181 @@
         }
       },
       "response": []
+    },
+    {
+      "name": "ReplayDemo",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:7060/api/replay-demo",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7060",
+          "path": [
+            "api",
+            "replay-demo"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": "Alex",
+              "disabled": true
+            },
+            {
+              "key": "age",
+              "value": "30",
+              "disabled": true
+            },
+            {
+              "key": "code",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CheckStatus-Replay",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:7060/runtime/webhooks/durabletask/instances/16cf890d14d146c2a61461e2a99ea31c?code=",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7060",
+          "path": [
+            "runtime",
+            "webhooks",
+            "durabletask",
+            "instances",
+            "16cf890d14d146c2a61461e2a99ea31c"
+          ],
+          "query": [
+            {
+              "key": "code",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Order-fullfilment Trigger",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"orderId\": \"ORD-2027-REFUND-01\",\r\n  \"customerEmail\": \"customer@example.com\",\r\n  \"skuId\": \"SKU-LAPTOP-01\",\r\n  \"quantity\": 500,\r\n  \"amount\": 1999.98,\r\n  \"shipmentLegs\": [\r\n    {\r\n      \"legId\": \"LEG-1\",\r\n      \"warehouseId\": \"WH-EAST\",\r\n      \"carrier\": \"UPS\"\r\n    }\r\n  ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:7060/api/orders/fulfill",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7060",
+          "path": [
+            "api",
+            "orders",
+            "fulfill"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CheckStatus-Order",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:7060/runtime/webhooks/durabletask/instances/7bd4b73edc294b26972c7acb18ab89d5?code=",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7060",
+          "path": [
+            "runtime",
+            "webhooks",
+            "durabletask",
+            "instances",
+            "7bd4b73edc294b26972c7acb18ab89d5"
+          ],
+          "query": [
+            {
+              "key": "code",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "SendEvent-RefundApproved",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "true",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:7060/runtime/webhooks/durabletask/instances/7bd4b73edc294b26972c7acb18ab89d5/raiseEvent/RefundApproved?code=",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "7060",
+          "path": [
+            "runtime",
+            "webhooks",
+            "durabletask",
+            "instances",
+            "7bd4b73edc294b26972c7acb18ab89d5",
+            "raiseEvent",
+            "RefundApproved"
+          ],
+          "query": [
+            {
+              "key": "code",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
     }
   ]
 }
