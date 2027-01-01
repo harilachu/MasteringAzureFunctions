@@ -24,7 +24,9 @@
   "extensions": {
     "blobs": {},
     "cosmosDb": {},
-    "durableTask": {},
+    "durableTask": {
+      "hubName": "orders"
+    },
     "eventHubs": {},
     "http": {
       "routePrefix": "api",
